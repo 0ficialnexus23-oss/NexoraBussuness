@@ -1,0 +1,68 @@
+[2026-05-31 18:18:01] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 18:21:34] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 18:21:51] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 18:22:07] [ADVERTENCIA] Intento de login fallido para usuario: admin
+[2026-05-31 18:22:22] [ADVERTENCIA] Intento de login fallido para usuario: admin
+[2026-05-31 18:22:41] [ADVERTENCIA] Intento de login fallido para usuario: admin
+[2026-05-31 18:25:07] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 18:25:14] [ADVERTENCIA] Intento de login sin credenciales
+[2026-05-31 18:25:23] [ADVERTENCIA] Intento de login fallido para usuario: admin
+[2026-05-31 18:26:32] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 18:26:46] [ADVERTENCIA] Intento de login fallido para usuario: admin
+[2026-05-31 18:26:47] [ADVERTENCIA] Intento de login sin credenciales
+[2026-05-31 18:26:49] [INFO] Aplicación cerrada desde login
+[2026-05-31 19:52:59] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 19:53:50] [ÉXITO] Usuario admin inició sesión
+[2026-05-31 19:53:52] [INFO] Dashboard abierto por: Administrador
+[2026-05-31 19:53:59] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:54:03] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:04] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:05] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:06] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:06] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:06] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:06] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:07] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:54:10] [INFO] Ventana de clientes abierta por: Administrador
+[2026-05-31 19:55:05] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:06] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:06] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:06] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:07] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:07] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:07] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:08] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:08] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:09] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:09] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:10] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:10] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:12] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 19:55:14] [INFO] Ventana de productos abierta por: Administrador
+[2026-05-31 19:55:17] [INFO] Ventana de clientes abierta por: Administrador
+[2026-05-31 19:55:19] [INFO] Ventana de reportes abierta por: Administrador
+[2026-05-31 19:55:22] [INFO] Ventana de configuración abierta por: Administrador
+[2026-05-31 19:55:24] [ÉXITO] Backup creado: C:\Users\aaron\OneDrive\Escritorio\Aplicación\NexoraBusiness\backups\nexora_backup_20260531_195524.db
+[2026-05-31 19:55:29] [ÉXITO] Backup creado: C:\Users\aaron\OneDrive\Escritorio\Aplicación\NexoraBusiness\backups\nexora_backup_20260531_195529.db
+[2026-05-31 19:58:09] [INFO] === NEXORA BUSINESS - FINALIZADO ===
+[2026-05-31 20:38:06] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 20:38:21] [ÉXITO] Usuario admin inició sesión
+[2026-05-31 20:38:22] [INFO] Dashboard abierto por: Administrador
+[2026-05-31 20:38:26] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 20:41:30] [INFO] Ventana de reportes abierta por: Administrador
+[2026-05-31 20:41:44] [INFO] Ventana de clientes abierta por: Administrador
+[2026-05-31 20:42:21] [INFO] === NEXORA BUSINESS - FINALIZADO ===
+[2026-05-31 20:45:25] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 20:45:38] [ÉXITO] Usuario admin inició sesión
+[2026-05-31 20:45:40] [INFO] Dashboard abierto por: Administrador
+[2026-05-31 20:45:46] [INFO] Ventana de clientes abierta por: Administrador
+[2026-05-31 20:46:10] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 20:47:49] [INFO] Ventana de configuración abierta por: Administrador
+[2026-05-31 20:53:43] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 20:54:03] [INFO] Aplicación cerrada desde login
+[2026-05-31 20:54:21] [INFO] === NEXORA BUSINESS - INICIANDO ===
+[2026-05-31 20:54:34] [ÉXITO] Usuario admin inició sesión
+[2026-05-31 20:54:36] [INFO] Dashboard abierto por: Administrador
+[2026-05-31 20:54:40] [INFO] Ventana de clientes abierta por: Administrador
+[2026-05-31 20:55:08] [INFO] Ventana de ventas abierta por: Administrador
+[2026-05-31 20:55:37] [INFO] === NEXORA BUSINESS - FINALIZADO ===

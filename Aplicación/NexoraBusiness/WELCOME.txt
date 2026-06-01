@@ -1,0 +1,181 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                   BIENVENIDO A NEXORA BUSINESS                     ║
+║              Sistema Profesional de Gestión Empresarial            ║
+║                          Versión 1.0.0                             ║
+╚════════════════════════════════════════════════════════════════════╝
+
+¡Gracias por elegir Nexora Business!
+
+Este es un sistema profesional de gestión empresarial desarrollado con
+Python, diseñado para facilitar la administración de su negocio.
+
+═══════════════════════════════════════════════════════════════════════
+
+📋 CONTENIDO DE ESTA CARPETA:
+
+✓ main.py                 - Ejecute este archivo para iniciar la app
+✓ setup.bat               - Script de instalación automática
+✓ requirements.txt        - Dependencias necesarias
+✓ README.md               - Guía completa de usuario
+✓ INSTALL.md              - Instrucciones de instalación
+✓ TECHNICAL.md            - Documentación técnica
+✓ CHANGELOG.md            - Historial de cambios
+
+═══════════════════════════════════════════════════════════════════════
+
+🚀 INICIO RÁPIDO:
+
+1. INSTALACIÓN (primera vez):
+   - Opción A: Ejecute "setup.bat" (recomendado)
+   - Opción B: Ejecute manualmente los comandos en INSTALL.md
+
+2. EJECUTAR LA APLICACIÓN:
+   - Opción A: Haga doble clic en "main.py"
+   - Opción B: Ejecute "python main.py" en CMD
+
+3. CREDENCIALES INICIALES:
+   - Usuario: admin
+   - Contraseña: admin123
+   ⚠️ CAMBIAR CONTRASEÑA EN EL PRIMER ACCESO
+
+═══════════════════════════════════════════════════════════════════════
+
+✨ CARACTERÍSTICAS PRINCIPALES:
+
+🔐 Seguridad
+   • Sistema de login con roles (Administrador/Empleado)
+   • Contraseñas encriptadas
+   • Control de acceso
+
+📊 Dashboard
+   • Estadísticas en tiempo real
+   • Gráficos de ventas
+   • Información de inventario
+
+📦 Gestión de Productos
+   • CRUD completo
+   • Control de stock
+   • Categorización
+
+👥 Gestión de Clientes
+   • Registro de clientes
+   • Historial de compras
+   • Información de contacto
+
+💰 Sistema de Ventas
+   • Carrito de compras
+   • Cálculo automático de impuestos
+   • Múltiples métodos de pago
+   • Facturas PDF
+
+📈 Reportes
+   • Ventas diarias, semanales, mensuales
+   • Productos más vendidos
+   • Clientes frecuentes
+   • Exportación a Excel y PDF
+
+💾 Backups
+   • Sistema de copias de seguridad
+   • Restauración automática
+   • Gestión de backups
+
+═══════════════════════════════════════════════════════════════════════
+
+📞 SOPORTE Y AYUDA:
+
+Si encuentra problemas durante la instalación o uso:
+
+1. Lea los archivos README.md e INSTALL.md
+2. Verifique que Python 3.8+ está instalado
+3. Ejecute el script setup.bat nuevamente
+4. Contacte al administrador del sistema
+
+═══════════════════════════════════════════════════════════════════════
+
+🛠️ REQUISITOS DEL SISTEMA:
+
+• Windows 7 o superior (Windows 10/11 recomendado)
+• Python 3.8 o superior
+• 512 MB de RAM mínimo
+• 500 MB de espacio en disco
+• Conexión a Internet (solo para instalar)
+
+═══════════════════════════════════════════════════════════════════════
+
+📁 ESTRUCTURA DEL PROYECTO:
+
+NexoraBusiness/
+  ├── database/          - Módulos de base de datos
+  ├── modules/           - Interfaz gráfica
+  ├── utils/             - Funciones auxiliares
+  ├── reports/           - Reportes generados
+  ├── backups/           - Copias de seguridad
+  ├── assets/            - Recursos (imágenes, etc.)
+  └── main.py            - Archivo principal
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 PRÓXIMOS PASOS:
+
+1. Instale las dependencias (ejecute setup.bat)
+2. Inicie la aplicación (python main.py)
+3. Inicie sesión con admin/admin123
+4. Cambie la contraseña del usuario administrador
+5. Configure los datos de su empresa
+6. Cree usuarios para sus empleados
+7. Comience a registrar productos y ventas
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ VERIFICACIÓN DE INSTALACIÓN:
+
+Para verificar que todo está correcto:
+
+1. Abra CMD/PowerShell en esta carpeta
+2. Ejecute: python test.py
+3. Verifique que todas las pruebas pasen
+
+═══════════════════════════════════════════════════════════════════════
+
+📝 PRIMERAS ACCIONES:
+
+Después de instalar y conectarse:
+
+□ Cambiar contraseña de admin (Configuración → Usuarios)
+□ Completar datos de la empresa (Configuración → Empresa)
+□ Crear usuarios para empleados (Configuración → Usuarios)
+□ Registrar categorías de productos (Módulo Productos)
+□ Importar/crear catálogo de productos
+□ Registrar clientes existentes
+□ Realizar una venta de prueba
+□ Generar primer reporte
+
+═══════════════════════════════════════════════════════════════════════
+
+💡 TIPS ÚTILES:
+
+• Cree backups regularmente (Configuración → Backup)
+• Revise los reportes semanalmente
+• Mantenga actualizado el inventario
+• Use los gráficos del dashboard para análisis
+• Exporte reportes para análisis en Excel
+• Asigne roles apropiados a cada empleado
+
+═══════════════════════════════════════════════════════════════════════
+
+🔗 INFORMACIÓN TÉCNICA:
+
+Desarrollador: Senior Software Developer
+Versión: 1.0.0
+Licencia: Privada
+Base de Datos: SQLite
+Interfaz: CustomTkinter
+Lenguaje: Python 3.8+
+
+═══════════════════════════════════════════════════════════════════════
+
+¡Gracias por usar Nexora Business! 
+Si tiene sugerencias o comentarios, contacte al administrador.
+
+Última actualización: 2024
+═══════════════════════════════════════════════════════════════════════

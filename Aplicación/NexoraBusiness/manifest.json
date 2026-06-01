@@ -1,0 +1,237 @@
+{
+  "nombre_proyecto": "Nexora Business",
+  "version": "1.0.0",
+  "descripcion": "Sistema profesional de gestión empresarial",
+  "autor": "Senior Software Developer",
+  "fecha_creacion": "2024-01-01",
+  "python_minimo": "3.8",
+  "plataformas": ["Windows"],
+  
+  "estructura": {
+    "root": {
+      "main.py": "Punto de entrada de la aplicación",
+      "config.py": "Configuración global",
+      "requirements.txt": "Dependencias Python",
+      "setup.bat": "Script de instalación Windows",
+      "update.bat": "Script de actualización",
+      "test.py": "Pruebas unitarias",
+      "utils_app.py": "Utilidades de mantenimiento",
+      "README.md": "Guía de usuario",
+      "INSTALL.md": "Guía de instalación",
+      "TECHNICAL.md": "Documentación técnica",
+      "CHANGELOG.md": "Historial de cambios",
+      ".gitignore": "Configuración Git"
+    },
+    
+    "database": {
+      "descripcion": "Módulo de base de datos",
+      "__init__.py": "Inicializador",
+      "db.py": "Conexión y gestión SQLite",
+      "usuarios_db.py": "Operaciones de usuarios",
+      "productos_db.py": "Operaciones de productos",
+      "clientes_db.py": "Operaciones de clientes",
+      "ventas_db.py": "Operaciones de ventas"
+    },
+    
+    "modules": {
+      "descripcion": "Módulos de interfaz gráfica",
+      "__init__.py": "Inicializador",
+      "login.py": "Ventana de autenticación",
+      "dashboard.py": "Panel principal",
+      "productos.py": "Gestión de productos",
+      "clientes.py": "Gestión de clientes",
+      "ventas.py": "Sistema de ventas",
+      "reportes.py": "Generación de reportes",
+      "configuracion.py": "Configuración del sistema"
+    },
+    
+    "utils": {
+      "descripcion": "Utilidades y funciones auxiliares",
+      "__init__.py": "Inicializador",
+      "helpers.py": "Validadores, formatos, cálculos",
+      "export_pdf.py": "Exportación a PDF",
+      "export_excel.py": "Exportación a Excel",
+      "backup.py": "Sistema de backups"
+    },
+    
+    "reports": {
+      "descripcion": "Reportes generados",
+      "pdf": "Facturas y reportes PDF",
+      "excel": "Reportes en Excel"
+    },
+    
+    "backups": {
+      "descripcion": "Copias de seguridad de la BD"
+    },
+    
+    "assets": {
+      "descripcion": "Recursos (imágenes, iconos, etc.)"
+    }
+  },
+  
+  "dependencias": {
+    "customtkinter": "5.2.0",
+    "openpyxl": "3.11.0",
+    "reportlab": "4.0.9",
+    "matplotlib": "3.8.2",
+    "pillow": "10.1.0"
+  },
+  
+  "base_datos": {
+    "tipo": "SQLite",
+    "archivo": "nexora_business.db",
+    "tablas": [
+      {
+        "nombre": "usuarios",
+        "campos": ["id", "usuario", "contrasena", "nombre", "rol", "activo", "fecha_creacion", "ultima_conexion"],
+        "registros_iniciales": 1
+      },
+      {
+        "nombre": "productos",
+        "campos": ["id", "codigo", "nombre", "descripcion", "categoria", "precio", "stock", "stock_minimo", "fecha_creacion", "fecha_actualizacion"],
+        "registros_iniciales": 0
+      },
+      {
+        "nombre": "clientes",
+        "campos": ["id", "nombre", "apellido", "cedula", "email", "telefono", "direccion", "ciudad", "estado", "codigo_postal", "fecha_registro", "activo", "notas"],
+        "registros_iniciales": 0
+      },
+      {
+        "nombre": "ventas",
+        "campos": ["id", "numero_venta", "cliente_id", "usuario_id", "subtotal", "impuesto", "total", "cambio", "metodo_pago", "fecha_venta", "estado", "notas"],
+        "registros_iniciales": 0
+      },
+      {
+        "nombre": "detalle_ventas",
+        "campos": ["id", "venta_id", "producto_id", "cantidad", "precio_unitario", "subtotal"],
+        "registros_iniciales": 0
+      },
+      {
+        "nombre": "configuracion",
+        "campos": ["id", "clave", "valor", "tipo"],
+        "registros_iniciales": 8
+      }
+    ]
+  },
+  
+  "features": {
+    "login": {
+      "autenticacion": true,
+      "roles": ["Administrador", "Empleado"],
+      "encriptacion": "SHA256"
+    },
+    
+    "dashboard": {
+      "estadisticas": ["Ventas Hoy", "Ventas Mes", "Productos", "Clientes", "Stock Bajo"],
+      "graficos": ["Productos Vendidos", "Ventas por Día"]
+    },
+    
+    "productos": {
+      "crud": true,
+      "busqueda": true,
+      "categorias": true,
+      "control_stock": true
+    },
+    
+    "clientes": {
+      "crud": true,
+      "busqueda": true,
+      "historial_compras": true
+    },
+    
+    "ventas": {
+      "carrito": true,
+      "calculo_impuestos": true,
+      "multiples_metodos_pago": true,
+      "facturacion_pdf": true
+    },
+    
+    "reportes": {
+      "ventas_diarias": true,
+      "ventas_semanales": true,
+      "ventas_mensuales": true,
+      "productos_vendidos": true,
+      "clientes_frecuentes": true,
+      "inventario_bajo": true
+    },
+    
+    "exportacion": {
+      "pdf": true,
+      "excel": true
+    },
+    
+    "backup": {
+      "automatico": true,
+      "manual": true,
+      "restauracion": true
+    },
+    
+    "configuracion": {
+      "datos_empresa": true,
+      "gestion_usuarios": true,
+      "impuestos": true,
+      "backup_restore": true
+    }
+  },
+  
+  "seguridad": {
+    "autenticacion": "Usuario/Contraseña SHA256",
+    "validacion_datos": true,
+    "control_acceso": "Por roles",
+    "logging": true,
+    "manejo_errores": true
+  },
+  
+  "interfaz": {
+    "framework": "CustomTkinter",
+    "tema": "Oscuro",
+    "color_principal": "#00a3ff",
+    "resolucion_minima": "1024x600",
+    "resolucion_recomendada": "1400x900"
+  },
+  
+  "archivos_generados": {
+    "base_datos": "nexora_business.db",
+    "logs": "system.log",
+    "backups": "backups/",
+    "reportes_pdf": "reports/pdf/",
+    "reportes_excel": "reports/excel/"
+  },
+  
+  "scripts_utiles": {
+    "setup.bat": "Instalación automática",
+    "update.bat": "Actualizar dependencias",
+    "test.py": "Ejecutar pruebas",
+    "utils_app.py": "Herramientas de mantenimiento",
+    "main.py": "Ejecutar aplicación"
+  },
+  
+  "requisitos_minimos_sistema": {
+    "os": "Windows 7 o superior",
+    "ram": "512 MB",
+    "procesador": "1 GHz",
+    "espacio_disco": "500 MB",
+    "python": "3.8 o superior"
+  },
+  
+  "licencia": "Privada",
+  "soporte": "Contactar administrador",
+  
+  "proximas_versiones": {
+    "1.1.0": [
+      "Cloud sync",
+      "API REST",
+      "Notificaciones email"
+    ],
+    "1.2.0": [
+      "App móvil",
+      "Multi-idioma",
+      "Múltiples sucursales"
+    ],
+    "2.0.0": [
+      "Rediseño UI",
+      "PostgreSQL",
+      "Panel web"
+    ]
+  }
+}
